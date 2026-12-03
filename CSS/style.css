@@ -494,6 +494,11 @@ a:focus-visible {
     color: var(--color-text-title);
 }
 
+.form-control::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+}
+
 .form-control:focus {
     background: rgba(0, 0, 0, 0.42);
     border-color: var(--color-gold);

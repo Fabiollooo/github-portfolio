@@ -103,7 +103,7 @@
                 I enjoy turning ideas into useful digital products, especially in web development and applied software projects.
               </p>
               <p data-i18n="aboutP2">
-                Beyond coursework,  I focus on backend development, database-driven applications, and building practical full-stack projects.
+                Beyond coursework, I focus on backend development, database-driven applications, and building practical full-stack projects. I also have a strong interest in data analysis: cleaning real-world data, building models, and turning the results into clear insights.
               </p>
 
               <button class="btn btn-outline-brand btn-sm mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#aboutDetails" aria-expanded="false" aria-controls="aboutDetails" data-i18n="readMore">
@@ -265,6 +265,16 @@
                 <aside>
                   <h2 class="project-index-title">Project Index</h2>
                   <div class="dropdown">
+                    <button aria-expanded="false">Flat Fair Price Checker</button>
+                    <ul>
+                      <li><a href="#cd-project2-overview">Overview</a></li>
+                      <li><a href="#cd-project2-tech">Technologies</a></li>
+                      <li><a href="#cd-project2-features">Features</a></li>
+                      <li><a href="#cd-project2-screenshots">Screenshots</a></li>
+                      <li><a href="#cd-project2-learning">What I Learned</a></li>
+                    </ul>
+                  </div>
+                  <div class="dropdown">
                     <button aria-expanded="false">To Do App</button>
                     <ul>
                       <li><a href="#cd-project1-overview">Overview</a></li>
@@ -274,18 +284,48 @@
                       <li><a href="#cd-project1-learning">What I Learned</a></li>
                     </ul>
                   </div>
-                  <div class="dropdown">
-                    <button aria-expanded="false">Patient Management</button>
-                    <ul>
-                      <li><a href="#cd-project3-overview">Overview</a></li>
-                      <li><a href="#cd-project3-tech">Technologies</a></li>
-                      <li><a href="#cd-project3-features">Features</a></li>
-                      <li><a href="#cd-project3-screenshots">Screenshots</a></li>
-                      <li><a href="#cd-project3-learning">What I Learned</a></li>
-                    </ul>
-                  </div>
                 </aside>
                 <main>
+                  <section id="cd-project2" class="project-card">
+                    <div class="project-header">
+                      <h2>Polish Flat Fair Price Checker</h2>
+                      <div class="project-meta">
+                        <span class="meta-pill">Python</span>
+                        <span class="meta-pill">scikit-learn</span>
+                        <span class="meta-pill">Streamlit</span>
+                      </div>
+                    </div>
+                    <h3 id="cd-project2-overview">Overview</h3>
+                    <p>A data mining project built on about 21,500 Polish apartment listings from Kaggle (2024). It covers the whole process, from raw data to an interactive Streamlit app.</p>
+                    <p>It answers two questions: do flats closer to the city centre cost more per m², and is a given flat fairly priced for its city?</p>
+                    <h3 id="cd-project2-tech">Technologies Used</h3>
+                    <ul class="tech-list">
+                      <li>Python, pandas, scikit-learn</li>
+                      <li>Jupyter Notebook</li>
+                      <li>Streamlit</li>
+                      <li>Data cleaning: justified imputation, removing duplicates and near-duplicates</li>
+                      <li>Feature engineering, linear regression against a baseline, decision tree classifier, data leakage checks</li>
+                    </ul>
+                    <h3 id="cd-project2-features">Features</h3>
+                    <ul class="feature-list">
+                      <li>Found a price drop of about 433 zł/m² for every km from the centre (R² 0.70)</li>
+                      <li>Regression fitted per city to compare the distance effect between cities</li>
+                      <li>Streamlit app with city filters, KPIs and a "fair price" checker</li>
+                      <li>Analysis code kept separate from the app, with every number in the app checked against the notebook</li>
+                    </ul>
+                    <h3 id="cd-project2-screenshots">Project Glimpse</h3>
+                    <div class="carousel">
+                      <button class="carousel-btn prev" aria-label="Previous screenshot">&#10094;</button>
+                      <div class="carousel-track">
+                        <img src="img/default/placeholder.png" alt="Polish Flat Fair Price Checker placeholder screenshot" class="carousel-image">
+                      </div>
+                      <button class="carousel-btn next" aria-label="Next screenshot">&#10095;</button>
+                    </div>
+                    <h3 id="cd-project2-learning">What I Learned</h3>
+                    <p>I learned how to clean real-world data and justify each choice, how to judge models honestly against a baseline, and how to explain metrics in plain language. I also learned how to turn an analysis into a usable app and a clear story that ends in a recommendation.</p>
+                    <p class="project-links"><a href="#" target="_blank" rel="noreferrer">GitHub Repository</a></p>
+                  </section>
+
                   <section id="cd-project1" class="project-card">
                     <div class="project-header">
                       <h2>To Do App</h2>
@@ -324,49 +364,6 @@
                     <p>Improved my C# WinForms skills, implemented authentication and task flows, and gained experience collaborating effectively on a duo project.</p>
                     <p class="project-links"><a href="https://github.com/Fabiollooo/winforms-todo-app" target="_blank" rel="noreferrer">GitHub Repository</a></p>
                   </section>
-
-                  <section id="cd-project3" class="project-card">
-                    <div class="project-header">
-                      <h2>Patient Management System</h2>
-                      <div class="project-meta">
-                        <span class="meta-pill">C++</span>
-                        <span class="meta-pill">Heap Queue</span>
-                        <span class="meta-pill">OOP</span>
-                      </div>
-                    </div>
-                    <h3 id="cd-project3-overview">Overview</h3>
-                    <p>A C++ console application for Accident & Emergency triage where patient priority determines service order via a heap-based queue.</p>
-                    <h3 id="cd-project3-tech">Technologies Used</h3>
-                    <ul class="tech-list">
-                      <li>C++</li>
-                      <li>Priority Queue and Heap</li>
-                      <li>Object-Oriented Programming</li>
-                    </ul>
-                    <h3 id="cd-project3-features">Features</h3>
-                    <ul class="feature-list">
-                      <li>Add patients with priority levels from 1-5</li>
-                      <li>Automatically queue by severity</li>
-                      <li>Call and remove next patient</li>
-                      <li>Search for patients by name</li>
-                      <li>Display queue status with priorities</li>
-                    </ul>
-                    <h3 id="cd-project3-screenshots">Project Glimpse</h3>
-                    <div class="carousel">
-                      <button class="carousel-btn prev" aria-label="Previous screenshot">&#10094;</button>
-                      <div class="carousel-track">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img1.png" alt="Program menu" class="carousel-image">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img2.png" alt="Adding patients" class="carousel-image">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img3.png" alt="Calling each patient" class="carousel-image">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img4.png" alt="Printing current queue" class="carousel-image">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img5.png" alt="Searching for patient" class="carousel-image">
-                        <img src="img/projects/cd_projects/project2/cd_project2_img6.png" alt="Displaying all patients" class="carousel-image">
-                      </div>
-                      <button class="carousel-btn next" aria-label="Next screenshot">&#10095;</button>
-                    </div>
-                    <h3 id="cd-project3-learning">What I Learned</h3>
-                    <p>I strengthened my understanding of heaps and queue behavior, practiced object-oriented C++ design, and improved validation and dynamic update handling.</p>
-                    <p class="project-links"><a href="https://github.com/Fabiollooo/HospitalQueue" target="_blank" rel="noreferrer">GitHub Repository</a></p>
-                  </section>
                 </main>
               </div>
             </div>
@@ -378,7 +375,7 @@
                 <aside>
                   <h2 class="project-index-title">Project Index</h2>
                   <div class="dropdown">
-                    <button aria-expanded="false">FurEverPets</button>
+                    <button aria-expanded="false">Music Festival System</button>
                     <ul>
                       <li><a href="#wd-project1-overview">Overview</a></li>
                       <li><a href="#wd-project1-tech">Technologies</a></li>
@@ -401,38 +398,42 @@
                 <main>
                   <section id="wd-project1" class="project-card">
                     <div class="project-header">
-                      <h2>FurEverPets</h2>
+                      <h2>Campus Sessions: Music Festival Management System</h2>
                       <div class="project-meta">
-                        <span class="meta-pill">CodeIgniter</span>
-                        <span class="meta-pill">PHP</span>
-                        <span class="meta-pill">MySQL</span>
+                        <span class="meta-pill">Spring Boot</span>
+                        <span class="meta-pill">Java</span>
+                        <span class="meta-pill">Thymeleaf</span>
                       </div>
                     </div>
                     <h3 id="wd-project1-overview">Overview</h3>
-                    <p>FurEverPets is an e-commerce style website prototype for browsing pet products such as food, toys, and accessories without full checkout integration.</p>
+                    <p>A Spring Boot web app for running a music festival. Staff use it to manage artists, stage lineups and shifts.</p>
+                    <p>Festival scheduling gets messy quickly. The app stops performances from clashing, including guest appearances and the transfer time between stages, and it finds overlapping staff shifts.</p>
                     <h3 id="wd-project1-tech">Technologies Used</h3>
                     <ul class="tech-list">
-                      <li>CodeIgniter (PHP Framework)</li>
-                      <li>MySQL</li>
-                      <li>HTML and CSS</li>
+                      <li>Java, Spring Boot</li>
+                      <li>Spring Data JPA (derived queries, paging and sorting)</li>
+                      <li>Thymeleaf</li>
+                      <li>Relational database (MySQL)</li>
+                      <li>Git and GitHub, with separate branches for development and the final version</li>
                     </ul>
                     <h3 id="wd-project1-features">Features</h3>
                     <ul class="feature-list">
-                      <li>Browse and filter products by category</li>
-                      <li>View product details and images</li>
-                      <li>Simulated cart and wishlist interactions</li>
+                      <li>Artist directory with search, genre and headliner filters, paging, editing with validation, and archiving</li>
+                      <li>Lineups by stage and day, with conflict checks and a configurable 30-minute transfer rule</li>
+                      <li>Shift scheduling that finds overlapping shifts and helps resolve them</li>
+                      <li>Staff Workload Analysis: a custom feature that goes beyond basic add, edit and delete</li>
                     </ul>
                     <h3 id="wd-project1-screenshots">Project Glimpse</h3>
                     <div class="carousel">
                       <button class="carousel-btn prev" aria-label="Previous screenshot">&#10094;</button>
                       <div class="carousel-track">
-                        <img src="img/default/placeholder.png" alt="FurEverPets project placeholder screenshot" class="carousel-image">
+                        <img src="img/default/placeholder.png" alt="Music Festival Management System placeholder screenshot" class="carousel-image">
                       </div>
                       <button class="carousel-btn next" aria-label="Next screenshot">&#10095;</button>
                     </div>
                     <h3 id="wd-project1-learning">What I Learned</h3>
-                    <p>I gained hands-on experience using MVC structure in CodeIgniter, connecting SQL-backed data flows, and refining responsive UI behavior.</p>
-                    <p class="project-links"><a href="https://github.com/Fabiollooo/FurEverPetSupplies/tree/main" target="_blank" rel="noreferrer">GitHub Repository</a></p>
+                    <p>I learned how to structure a full-stack MVC app with controller, service and repository layers, and how to write scheduling and conflict-detection logic. I also learned how to change a database design when new requirements come in, and how to scope work to hit a deadline.</p>
+                    <p class="project-links"><a href="https://github.com/Fabiollooo/MusicFestivalManagementSystem" target="_blank" rel="noreferrer">GitHub Repository</a></p>
                   </section>
 
                   <section id="wd-project2" class="project-card">
@@ -677,12 +678,12 @@
 
                 <div class="mb-3">
                   <label class="form-label" for="name" data-i18n="labelName">Name</label>
-                  <input class="form-control" type="text" name="fname" id="name" autocomplete="off" required>
+                  <input class="form-control" type="text" name="fname" id="name" autocomplete="off" required data-i18n-placeholder="placeholderName" placeholder="Your name">
                 </div>
 
                 <div class="mb-3">
                   <label class="form-label" for="email" data-i18n="labelEmail">Email</label>
-                  <input class="form-control" type="email" name="email" id="email" required>
+                  <input class="form-control" type="email" name="email" id="email" required data-i18n-placeholder="placeholderEmail" placeholder="you@example.com">
                 </div>
 
                 <div class="mb-3">
