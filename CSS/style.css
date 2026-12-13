@@ -750,9 +750,9 @@ footer {
 
 #paletteSlider li[data-step="0"] { background: linear-gradient(130deg, #080808, #ff7a00); }
 #paletteSlider li[data-step="1"] { background: linear-gradient(130deg, #1a0033, #ff0080); }
-#paletteSlider li[data-step="2"] { background: linear-gradient(130deg, #111827, #FF6B5B); }
-#paletteSlider li[data-step="3"] { background: linear-gradient(130deg, #200A5E, #FFE566); }
-#paletteSlider li[data-step="4"] { background: linear-gradient(130deg, #0F2D0F, #9BFF00); }
+#paletteSlider li[data-step="2"] { background: linear-gradient(130deg, #2a1035, #e0457b 40%, #ff7a3d 70%, #ffc46b); }
+#paletteSlider li[data-step="3"] { background: linear-gradient(130deg, #111827, #FF6B5B); }
+#paletteSlider li[data-step="4"] { background: linear-gradient(130deg, #200A5E, #FFE566); }
 #paletteSlider li[data-step="5"] { background: linear-gradient(130deg, #0c0a0f, #9e6eff); }
 #paletteSlider li[data-step="6"] { background: linear-gradient(130deg, #0d0d0d, #ffd700); }
 

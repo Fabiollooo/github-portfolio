@@ -41,6 +41,26 @@ document.addEventListener("DOMContentLoaded", () => {
       "--shadow-glow": "0 0 0 1px rgba(0, 217, 255, 0.25), 0 0 24px rgba(0, 217, 255, 0.35), inset 0 0 20px rgba(255, 0, 128, 0.1)"
     },
     {
+      // Vice City: sunset orange sun, flamingo-pink haze, deep night-purple sky
+      "--color-bg-main": "#170b28",
+      "--color-bg-gradient-start": "#0e0619",
+      "--color-bg-gradient-end": "#2a1035",
+      "--color-surface-1": "rgba(255, 128, 64, 0.14)",
+      "--color-surface-2": "rgba(255, 79, 163, 0.06)",
+      "--color-border-soft": "rgba(255, 128, 64, 0.32)",
+      "--color-border-strong": "rgba(255, 92, 140, 0.72)",
+      "--color-gold": "#ff7a3d",
+      "--color-gold-light": "#ffaa5c",
+      "--color-gold-dark": "#e0457b",
+      "--color-text-main": "#f7e6dc",
+      "--color-text-muted": "#d6b8b4",
+      "--color-text-title": "#ffe9d2",
+      "--color-accent-contrast": "#2a0f1a",
+      "--color-nav-bg": "rgba(23, 11, 40, 0.88)",
+      "--color-footer-bg": "rgba(14, 6, 25, 0.93)",
+      "--shadow-glow": "0 0 0 1px rgba(255, 122, 61, 0.24), 0 0 24px rgba(255, 122, 61, 0.32), 0 0 44px rgba(255, 79, 163, 0.16)"
+    },
+    {
       "--color-bg-main": "#111827",
       "--color-bg-gradient-start": "#0a0f18",
       "--color-bg-gradient-end": "#111827",
@@ -77,25 +97,6 @@ document.addEventListener("DOMContentLoaded", () => {
       "--color-nav-bg": "rgba(32, 10, 94, 0.88)",
       "--color-footer-bg": "rgba(26, 8, 74, 0.92)",
       "--shadow-glow": "0 0 0 1px rgba(255, 229, 102, 0.16), 0 0 24px rgba(255, 229, 102, 0.28)"
-    },
-    {
-      "--color-bg-main": "#0F2D0F",
-      "--color-bg-gradient-start": "#061c06",
-      "--color-bg-gradient-end": "#0F2D0F",
-      "--color-surface-1": "rgba(155, 255, 0, 0.14)",
-      "--color-surface-2": "rgba(155, 255, 0, 0.05)",
-      "--color-border-soft": "rgba(155, 255, 0, 0.3)",
-      "--color-border-strong": "rgba(155, 255, 0, 0.7)",
-      "--color-gold": "#9BFF00",
-      "--color-gold-light": "#b8ff4d",
-      "--color-gold-dark": "#6ba300",
-      "--color-text-main": "#e8f5d0",
-      "--color-text-muted": "#c4daa8",
-      "--color-text-title": "#f5fde8",
-      "--color-accent-contrast": "#1a3d1a",
-      "--color-nav-bg": "rgba(15, 45, 15, 0.88)",
-      "--color-footer-bg": "rgba(12, 35, 12, 0.92)",
-      "--shadow-glow": "0 0 0 1px rgba(155, 255, 0, 0.16), 0 0 24px rgba(155, 255, 0, 0.28)"
     },
     {
       "--color-bg-main": "#0c0a0f",
